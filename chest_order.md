@@ -1,250 +1,250 @@
 # ~/assets/csv_logic/chest_order.csv
-| "Name" | "Chest" | 
-| --- | --- | 
-| "String" | "String" | 
-| "Newbie1" | "Newbie1" | 
-| "Newbie2" | "Newbie2" | 
-| "Newbie3" | "NewbieRandom" | 
-| "Newbie4" | "NewbieFixedEpic" | 
-| "Newbie5" | "NewbieRandom" | 
-| "Newbie6" | "NewbieRandom" | 
-| "MainCycle" | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Magic" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Giant" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Magic" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Giant" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Giant" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Magic" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
-|   | "Silver" | 
-|   | "Gold" | 
-|   | "Silver" | 
+| No. | "Name" | "Chest" | 
+| --- | --- | --- | 
+| 1 | "String" | "String" | 
+| 2 | "Newbie1" | "Newbie1" | 
+| 3 | "Newbie2" | "Newbie2" | 
+| 4 | "Newbie3" | "NewbieRandom" | 
+| 5 | "Newbie4" | "NewbieFixedEpic" | 
+| 6 | "Newbie5" | "NewbieRandom" | 
+| 7 | "Newbie6" | "NewbieRandom" | 
+| 8 | "MainCycle" | "Silver" | 
+| 9 |   | "Silver" | 
+| 10 |   | "Silver" | 
+| 11 |   | "Gold" | 
+| 12 |   | "Silver" | 
+| 13 |   | "Silver" | 
+| 14 |   | "Gold" | 
+| 15 |   | "Silver" | 
+| 16 |   | "Silver" | 
+| 17 |   | "Silver" | 
+| 18 |   | "Silver" | 
+| 19 |   | "Magic" | 
+| 20 |   | "Silver" | 
+| 21 |   | "Silver" | 
+| 22 |   | "Gold" | 
+| 23 |   | "Silver" | 
+| 24 |   | "Silver" | 
+| 25 |   | "Silver" | 
+| 26 |   | "Gold" | 
+| 27 |   | "Silver" | 
+| 28 |   | "Silver" | 
+| 29 |   | "Silver" | 
+| 30 |   | "Silver" | 
+| 31 |   | "Gold" | 
+| 32 |   | "Silver" | 
+| 33 |   | "Gold" | 
+| 34 |   | "Silver" | 
+| 35 |   | "Silver" | 
+| 36 |   | "Silver" | 
+| 37 |   | "Silver" | 
+| 38 |   | "Gold" | 
+| 39 |   | "Silver" | 
+| 40 |   | "Silver" | 
+| 41 |   | "Silver" | 
+| 42 |   | "Silver" | 
+| 43 |   | "Gold" | 
+| 44 |   | "Silver" | 
+| 45 |   | "Silver" | 
+| 46 |   | "Gold" | 
+| 47 |   | "Silver" | 
+| 48 |   | "Silver" | 
+| 49 |   | "Silver" | 
+| 50 |   | "Silver" | 
+| 51 |   | "Gold" | 
+| 52 |   | "Silver" | 
+| 53 |   | "Silver" | 
+| 54 |   | "Gold" | 
+| 55 |   | "Silver" | 
+| 56 |   | "Silver" | 
+| 57 |   | "Silver" | 
+| 58 |   | "Silver" | 
+| 59 |   | "Giant" | 
+| 60 |   | "Silver" | 
+| 61 |   | "Silver" | 
+| 62 |   | "Gold" | 
+| 63 |   | "Silver" | 
+| 64 |   | "Silver" | 
+| 65 |   | "Silver" | 
+| 66 |   | "Gold" | 
+| 67 |   | "Silver" | 
+| 68 |   | "Silver" | 
+| 69 |   | "Silver" | 
+| 70 |   | "Silver" | 
+| 71 |   | "Gold" | 
+| 72 |   | "Silver" | 
+| 73 |   | "Gold" | 
+| 74 |   | "Silver" | 
+| 75 |   | "Silver" | 
+| 76 |   | "Silver" | 
+| 77 |   | "Silver" | 
+| 78 |   | "Gold" | 
+| 79 |   | "Silver" | 
+| 80 |   | "Silver" | 
+| 81 |   | "Silver" | 
+| 82 |   | "Silver" | 
+| 83 |   | "Gold" | 
+| 84 |   | "Silver" | 
+| 85 |   | "Silver" | 
+| 86 |   | "Gold" | 
+| 87 |   | "Silver" | 
+| 88 |   | "Silver" | 
+| 89 |   | "Silver" | 
+| 90 |   | "Silver" | 
+| 91 |   | "Gold" | 
+| 92 |   | "Silver" | 
+| 93 |   | "Silver" | 
+| 94 |   | "Gold" | 
+| 95 |   | "Silver" | 
+| 96 |   | "Silver" | 
+| 97 |   | "Silver" | 
+| 98 |   | "Silver" | 
+| 99 |   | "Gold" | 
+| 100 |   | "Silver" | 
+| 101 |   | "Silver" | 
+| 102 |   | "Gold" | 
+| 103 |   | "Silver" | 
+| 104 |   | "Silver" | 
+| 105 |   | "Silver" | 
+| 106 |   | "Gold" | 
+| 107 |   | "Silver" | 
+| 108 |   | "Silver" | 
+| 109 |   | "Silver" | 
+| 110 |   | "Silver" | 
+| 111 |   | "Gold" | 
+| 112 |   | "Silver" | 
+| 113 |   | "Gold" | 
+| 114 |   | "Silver" | 
+| 115 |   | "Silver" | 
+| 116 |   | "Silver" | 
+| 117 |   | "Silver" | 
+| 118 |   | "Gold" | 
+| 119 |   | "Silver" | 
+| 120 |   | "Silver" | 
+| 121 |   | "Silver" | 
+| 122 |   | "Silver" | 
+| 123 |   | "Gold" | 
+| 124 |   | "Silver" | 
+| 125 |   | "Silver" | 
+| 126 |   | "Gold" | 
+| 127 |   | "Silver" | 
+| 128 |   | "Silver" | 
+| 129 |   | "Silver" | 
+| 130 |   | "Silver" | 
+| 131 |   | "Gold" | 
+| 132 |   | "Silver" | 
+| 133 |   | "Silver" | 
+| 134 |   | "Gold" | 
+| 135 |   | "Silver" | 
+| 136 |   | "Silver" | 
+| 137 |   | "Silver" | 
+| 138 |   | "Silver" | 
+| 139 |   | "Magic" | 
+| 140 |   | "Silver" | 
+| 141 |   | "Silver" | 
+| 142 |   | "Gold" | 
+| 143 |   | "Silver" | 
+| 144 |   | "Silver" | 
+| 145 |   | "Silver" | 
+| 146 |   | "Gold" | 
+| 147 |   | "Silver" | 
+| 148 |   | "Silver" | 
+| 149 |   | "Silver" | 
+| 150 |   | "Silver" | 
+| 151 |   | "Gold" | 
+| 152 |   | "Silver" | 
+| 153 |   | "Gold" | 
+| 154 |   | "Silver" | 
+| 155 |   | "Silver" | 
+| 156 |   | "Silver" | 
+| 157 |   | "Silver" | 
+| 158 |   | "Gold" | 
+| 159 |   | "Silver" | 
+| 160 |   | "Silver" | 
+| 161 |   | "Silver" | 
+| 162 |   | "Silver" | 
+| 163 |   | "Gold" | 
+| 164 |   | "Silver" | 
+| 165 |   | "Silver" | 
+| 166 |   | "Giant" | 
+| 167 |   | "Silver" | 
+| 168 |   | "Silver" | 
+| 169 |   | "Silver" | 
+| 170 |   | "Silver" | 
+| 171 |   | "Gold" | 
+| 172 |   | "Silver" | 
+| 173 |   | "Silver" | 
+| 174 |   | "Gold" | 
+| 175 |   | "Silver" | 
+| 176 |   | "Silver" | 
+| 177 |   | "Silver" | 
+| 178 |   | "Silver" | 
+| 179 |   | "Gold" | 
+| 180 |   | "Silver" | 
+| 181 |   | "Silver" | 
+| 182 |   | "Gold" | 
+| 183 |   | "Silver" | 
+| 184 |   | "Silver" | 
+| 185 |   | "Silver" | 
+| 186 |   | "Gold" | 
+| 187 |   | "Silver" | 
+| 188 |   | "Silver" | 
+| 189 |   | "Silver" | 
+| 190 |   | "Silver" | 
+| 191 |   | "Gold" | 
+| 192 |   | "Silver" | 
+| 193 |   | "Gold" | 
+| 194 |   | "Silver" | 
+| 195 |   | "Silver" | 
+| 196 |   | "Silver" | 
+| 197 |   | "Silver" | 
+| 198 |   | "Giant" | 
+| 199 |   | "Silver" | 
+| 200 |   | "Silver" | 
+| 201 |   | "Silver" | 
+| 202 |   | "Silver" | 
+| 203 |   | "Gold" | 
+| 204 |   | "Silver" | 
+| 205 |   | "Silver" | 
+| 206 |   | "Gold" | 
+| 207 |   | "Silver" | 
+| 208 |   | "Silver" | 
+| 209 |   | "Silver" | 
+| 210 |   | "Silver" | 
+| 211 |   | "Magic" | 
+| 212 |   | "Silver" | 
+| 213 |   | "Silver" | 
+| 214 |   | "Gold" | 
+| 215 |   | "Silver" | 
+| 216 |   | "Silver" | 
+| 217 |   | "Silver" | 
+| 218 |   | "Silver" | 
+| 219 |   | "Gold" | 
+| 220 |   | "Silver" | 
+| 221 |   | "Silver" | 
+| 222 |   | "Gold" | 
+| 223 |   | "Silver" | 
+| 224 |   | "Silver" | 
+| 225 |   | "Silver" | 
+| 226 |   | "Gold" | 
+| 227 |   | "Silver" | 
+| 228 |   | "Silver" | 
+| 229 |   | "Silver" | 
+| 230 |   | "Silver" | 
+| 231 |   | "Gold" | 
+| 232 |   | "Silver" | 
+| 233 |   | "Gold" | 
+| 234 |   | "Silver" | 
+| 235 |   | "Silver" | 
+| 236 |   | "Silver" | 
+| 237 |   | "Silver" | 
+| 238 |   | "Gold" | 
+| 239 |   | "Silver" | 
+| 240 |   | "Silver" | 
+| 241 |   | "Silver" | 
+| 242 |   | "Silver" | 
+| 243 |   | "Gold" | 
+| 244 |   | "Silver" | 
+| 245 |   | "Silver" | 
+| 246 |   | "Gold" | 
+| 247 |   | "Silver" | 

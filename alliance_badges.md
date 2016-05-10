@@ -1,100 +1,100 @@
 # ~/assets/csv_logic/alliance_badges.csv
-| Name | IconSWF | IconExportName | 
-| --- | --- | --- | 
-| String | String | String | 
-| clan_badge_01_01 | sc/ui.sc | clan_badge_01_01 | 
-| clan_badge_01_02 | sc/ui.sc | clan_badge_01_02 | 
-| clan_badge_01_03 | sc/ui.sc | clan_badge_01_03 | 
-| clan_badge_01_04 | sc/ui.sc | clan_badge_01_04 | 
-| clan_badge_02_01 | sc/ui.sc | clan_badge_02_01 | 
-| clan_badge_02_02 | sc/ui.sc | clan_badge_02_02 | 
-| clan_badge_02_03 | sc/ui.sc | clan_badge_02_03 | 
-| clan_badge_02_04 | sc/ui.sc | clan_badge_02_04 | 
-| clan_badge_03_01 | sc/ui.sc | clan_badge_03_01 | 
-| clan_badge_03_02 | sc/ui.sc | clan_badge_03_02 | 
-| clan_badge_03_03 | sc/ui.sc | clan_badge_03_03 | 
-| clan_badge_03_04 | sc/ui.sc | clan_badge_03_04 | 
-| clan_badge_04_01 | sc/ui.sc | clan_badge_04_01 | 
-| clan_badge_04_02 | sc/ui.sc | clan_badge_04_02 | 
-| clan_badge_04_03 | sc/ui.sc | clan_badge_04_03 | 
-| clan_badge_04_04 | sc/ui.sc | clan_badge_04_04 | 
-| clan_badge_05_01 | sc/ui.sc | clan_badge_05_01 | 
-| clan_badge_05_02 | sc/ui.sc | clan_badge_05_02 | 
-| clan_badge_05_03 | sc/ui.sc | clan_badge_05_03 | 
-| clan_badge_05_04 | sc/ui.sc | clan_badge_05_04 | 
-| clan_badge_06_01 | sc/ui.sc | clan_badge_06_01 | 
-| clan_badge_06_02 | sc/ui.sc | clan_badge_06_02 | 
-| clan_badge_06_03 | sc/ui.sc | clan_badge_06_03 | 
-| clan_badge_06_04 | sc/ui.sc | clan_badge_06_04 | 
-| clan_badge_07_01 | sc/ui.sc | clan_badge_07_01 | 
-| clan_badge_07_02 | sc/ui.sc | clan_badge_07_02 | 
-| clan_badge_07_03 | sc/ui.sc | clan_badge_07_03 | 
-| clan_badge_07_04 | sc/ui.sc | clan_badge_07_04 | 
-| clan_badge_07_05 | sc/ui.sc | clan_badge_07_05 | 
-| clan_badge_07_06 | sc/ui.sc | clan_badge_07_06 | 
-| clan_badge_08_01 | sc/ui.sc | clan_badge_08_01 | 
-| clan_badge_08_02 | sc/ui.sc | clan_badge_08_02 | 
-| clan_badge_08_03 | sc/ui.sc | clan_badge_08_03 | 
-| clan_badge_09_01 | sc/ui.sc | clan_badge_09_01 | 
-| clan_badge_09_02 | sc/ui.sc | clan_badge_09_02 | 
-| clan_badge_09_03 | sc/ui.sc | clan_badge_09_03 | 
-| clan_badge_10_01 | sc/ui.sc | clan_badge_10_01 | 
-| clan_badge_10_02 | sc/ui.sc | clan_badge_10_02 | 
-| clan_badge_10_03 | sc/ui.sc | clan_badge_10_03 | 
-| clan_badge_10_04 | sc/ui.sc | clan_badge_10_04 | 
-| clan_badge_10_05 | sc/ui.sc | clan_badge_10_05 | 
-| clan_badge_10_06 | sc/ui.sc | clan_badge_10_06 | 
-| clan_badge_11_01 | sc/ui.sc | clan_badge_11_01 | 
-| clan_badge_11_02 | sc/ui.sc | clan_badge_11_02 | 
-| clan_badge_11_03 | sc/ui.sc | clan_badge_11_03 | 
-| clan_badge_12_01 | sc/ui.sc | clan_badge_12_01 | 
-| clan_badge_12_02 | sc/ui.sc | clan_badge_12_02 | 
-| clan_badge_12_03 | sc/ui.sc | clan_badge_12_03 | 
-| clan_badge_13_01 | sc/ui.sc | clan_badge_13_01 | 
-| clan_badge_13_02 | sc/ui.sc | clan_badge_13_02 | 
-| clan_badge_13_03 | sc/ui.sc | clan_badge_13_03 | 
-| clan_badge_14_01 | sc/ui.sc | clan_badge_14_01 | 
-| clan_badge_14_02 | sc/ui.sc | clan_badge_14_02 | 
-| clan_badge_14_03 | sc/ui.sc | clan_badge_14_03 | 
-| clan_badge_15_01 | sc/ui.sc | clan_badge_15_01 | 
-| clan_badge_15_02 | sc/ui.sc | clan_badge_15_02 | 
-| clan_badge_15_03 | sc/ui.sc | clan_badge_15_03 | 
-| clan_badge_15_04 | sc/ui.sc | clan_badge_15_04 | 
-| clan_badge_15_05 | sc/ui.sc | clan_badge_15_05 | 
-| clan_badge_15_06 | sc/ui.sc | clan_badge_15_06 | 
-| clan_badge_16_01 | sc/ui.sc | clan_badge_16_01 | 
-| clan_badge_16_02 | sc/ui.sc | clan_badge_16_02 | 
-| clan_badge_16_03 | sc/ui.sc | clan_badge_16_03 | 
-| clan_badge_16_04 | sc/ui.sc | clan_badge_16_04 | 
-| clan_badge_16_05 | sc/ui.sc | clan_badge_16_05 | 
-| clan_badge_16_06 | sc/ui.sc | clan_badge_16_06 | 
-| clan_badge_17_01 | sc/ui.sc | clan_badge_17_01 | 
-| clan_badge_17_02 | sc/ui.sc | clan_badge_17_02 | 
-| clan_badge_18_01 | sc/ui.sc | clan_badge_18_01 | 
-| clan_badge_18_02 | sc/ui.sc | clan_badge_18_02 | 
-| clan_badge_19_01 | sc/ui.sc | clan_badge_19_01 | 
-| clan_badge_19_02 | sc/ui.sc | clan_badge_19_02 | 
-| clan_badge_20_01 | sc/ui.sc | clan_badge_20_01 | 
-| clan_badge_20_02 | sc/ui.sc | clan_badge_20_02 | 
-| clan_badge_20_03 | sc/ui.sc | clan_badge_20_03 | 
-| clan_badge_21_01 | sc/ui.sc | clan_badge_21_01 | 
-| clan_badge_21_02 | sc/ui.sc | clan_badge_21_02 | 
-| clan_badge_21_03 | sc/ui.sc | clan_badge_21_03 | 
-| clan_badge_22_01 | sc/ui.sc | clan_badge_22_01 | 
-| clan_badge_22_02 | sc/ui.sc | clan_badge_22_02 | 
-| clan_badge_22_03 | sc/ui.sc | clan_badge_22_03 | 
-| clan_badge_22_04 | sc/ui.sc | clan_badge_22_04 | 
-| clan_badge_22_05 | sc/ui.sc | clan_badge_22_05 | 
-| clan_badge_22_06 | sc/ui.sc | clan_badge_22_06 | 
-| clan_badge_23_01 | sc/ui.sc | clan_badge_23_01 | 
-| clan_badge_23_02 | sc/ui.sc | clan_badge_23_02 | 
-| clan_badge_23_03 | sc/ui.sc | clan_badge_23_03 | 
-| clan_badge_24_01 | sc/ui.sc | clan_badge_24_01 | 
-| clan_badge_24_02 | sc/ui.sc | clan_badge_24_02 | 
-| clan_badge_24_03 | sc/ui.sc | clan_badge_24_03 | 
-| clan_badge_25_01 | sc/ui.sc | clan_badge_25_01 | 
-| clan_badge_25_02 | sc/ui.sc | clan_badge_25_02 | 
-| clan_badge_25_03 | sc/ui.sc | clan_badge_25_03 | 
-| clan_badge_25_04 | sc/ui.sc | clan_badge_25_04 | 
-| clan_badge_25_05 | sc/ui.sc | clan_badge_25_05 | 
-| clan_badge_25_06 | sc/ui.sc | clan_badge_25_06 | 
+| No. | Name | IconSWF | IconExportName | 
+| --- | --- | --- | --- | 
+| 1 | String | String | String | 
+| 2 | clan_badge_01_01 | sc/ui.sc | clan_badge_01_01 | 
+| 3 | clan_badge_01_02 | sc/ui.sc | clan_badge_01_02 | 
+| 4 | clan_badge_01_03 | sc/ui.sc | clan_badge_01_03 | 
+| 5 | clan_badge_01_04 | sc/ui.sc | clan_badge_01_04 | 
+| 6 | clan_badge_02_01 | sc/ui.sc | clan_badge_02_01 | 
+| 7 | clan_badge_02_02 | sc/ui.sc | clan_badge_02_02 | 
+| 8 | clan_badge_02_03 | sc/ui.sc | clan_badge_02_03 | 
+| 9 | clan_badge_02_04 | sc/ui.sc | clan_badge_02_04 | 
+| 10 | clan_badge_03_01 | sc/ui.sc | clan_badge_03_01 | 
+| 11 | clan_badge_03_02 | sc/ui.sc | clan_badge_03_02 | 
+| 12 | clan_badge_03_03 | sc/ui.sc | clan_badge_03_03 | 
+| 13 | clan_badge_03_04 | sc/ui.sc | clan_badge_03_04 | 
+| 14 | clan_badge_04_01 | sc/ui.sc | clan_badge_04_01 | 
+| 15 | clan_badge_04_02 | sc/ui.sc | clan_badge_04_02 | 
+| 16 | clan_badge_04_03 | sc/ui.sc | clan_badge_04_03 | 
+| 17 | clan_badge_04_04 | sc/ui.sc | clan_badge_04_04 | 
+| 18 | clan_badge_05_01 | sc/ui.sc | clan_badge_05_01 | 
+| 19 | clan_badge_05_02 | sc/ui.sc | clan_badge_05_02 | 
+| 20 | clan_badge_05_03 | sc/ui.sc | clan_badge_05_03 | 
+| 21 | clan_badge_05_04 | sc/ui.sc | clan_badge_05_04 | 
+| 22 | clan_badge_06_01 | sc/ui.sc | clan_badge_06_01 | 
+| 23 | clan_badge_06_02 | sc/ui.sc | clan_badge_06_02 | 
+| 24 | clan_badge_06_03 | sc/ui.sc | clan_badge_06_03 | 
+| 25 | clan_badge_06_04 | sc/ui.sc | clan_badge_06_04 | 
+| 26 | clan_badge_07_01 | sc/ui.sc | clan_badge_07_01 | 
+| 27 | clan_badge_07_02 | sc/ui.sc | clan_badge_07_02 | 
+| 28 | clan_badge_07_03 | sc/ui.sc | clan_badge_07_03 | 
+| 29 | clan_badge_07_04 | sc/ui.sc | clan_badge_07_04 | 
+| 30 | clan_badge_07_05 | sc/ui.sc | clan_badge_07_05 | 
+| 31 | clan_badge_07_06 | sc/ui.sc | clan_badge_07_06 | 
+| 32 | clan_badge_08_01 | sc/ui.sc | clan_badge_08_01 | 
+| 33 | clan_badge_08_02 | sc/ui.sc | clan_badge_08_02 | 
+| 34 | clan_badge_08_03 | sc/ui.sc | clan_badge_08_03 | 
+| 35 | clan_badge_09_01 | sc/ui.sc | clan_badge_09_01 | 
+| 36 | clan_badge_09_02 | sc/ui.sc | clan_badge_09_02 | 
+| 37 | clan_badge_09_03 | sc/ui.sc | clan_badge_09_03 | 
+| 38 | clan_badge_10_01 | sc/ui.sc | clan_badge_10_01 | 
+| 39 | clan_badge_10_02 | sc/ui.sc | clan_badge_10_02 | 
+| 40 | clan_badge_10_03 | sc/ui.sc | clan_badge_10_03 | 
+| 41 | clan_badge_10_04 | sc/ui.sc | clan_badge_10_04 | 
+| 42 | clan_badge_10_05 | sc/ui.sc | clan_badge_10_05 | 
+| 43 | clan_badge_10_06 | sc/ui.sc | clan_badge_10_06 | 
+| 44 | clan_badge_11_01 | sc/ui.sc | clan_badge_11_01 | 
+| 45 | clan_badge_11_02 | sc/ui.sc | clan_badge_11_02 | 
+| 46 | clan_badge_11_03 | sc/ui.sc | clan_badge_11_03 | 
+| 47 | clan_badge_12_01 | sc/ui.sc | clan_badge_12_01 | 
+| 48 | clan_badge_12_02 | sc/ui.sc | clan_badge_12_02 | 
+| 49 | clan_badge_12_03 | sc/ui.sc | clan_badge_12_03 | 
+| 50 | clan_badge_13_01 | sc/ui.sc | clan_badge_13_01 | 
+| 51 | clan_badge_13_02 | sc/ui.sc | clan_badge_13_02 | 
+| 52 | clan_badge_13_03 | sc/ui.sc | clan_badge_13_03 | 
+| 53 | clan_badge_14_01 | sc/ui.sc | clan_badge_14_01 | 
+| 54 | clan_badge_14_02 | sc/ui.sc | clan_badge_14_02 | 
+| 55 | clan_badge_14_03 | sc/ui.sc | clan_badge_14_03 | 
+| 56 | clan_badge_15_01 | sc/ui.sc | clan_badge_15_01 | 
+| 57 | clan_badge_15_02 | sc/ui.sc | clan_badge_15_02 | 
+| 58 | clan_badge_15_03 | sc/ui.sc | clan_badge_15_03 | 
+| 59 | clan_badge_15_04 | sc/ui.sc | clan_badge_15_04 | 
+| 60 | clan_badge_15_05 | sc/ui.sc | clan_badge_15_05 | 
+| 61 | clan_badge_15_06 | sc/ui.sc | clan_badge_15_06 | 
+| 62 | clan_badge_16_01 | sc/ui.sc | clan_badge_16_01 | 
+| 63 | clan_badge_16_02 | sc/ui.sc | clan_badge_16_02 | 
+| 64 | clan_badge_16_03 | sc/ui.sc | clan_badge_16_03 | 
+| 65 | clan_badge_16_04 | sc/ui.sc | clan_badge_16_04 | 
+| 66 | clan_badge_16_05 | sc/ui.sc | clan_badge_16_05 | 
+| 67 | clan_badge_16_06 | sc/ui.sc | clan_badge_16_06 | 
+| 68 | clan_badge_17_01 | sc/ui.sc | clan_badge_17_01 | 
+| 69 | clan_badge_17_02 | sc/ui.sc | clan_badge_17_02 | 
+| 70 | clan_badge_18_01 | sc/ui.sc | clan_badge_18_01 | 
+| 71 | clan_badge_18_02 | sc/ui.sc | clan_badge_18_02 | 
+| 72 | clan_badge_19_01 | sc/ui.sc | clan_badge_19_01 | 
+| 73 | clan_badge_19_02 | sc/ui.sc | clan_badge_19_02 | 
+| 74 | clan_badge_20_01 | sc/ui.sc | clan_badge_20_01 | 
+| 75 | clan_badge_20_02 | sc/ui.sc | clan_badge_20_02 | 
+| 76 | clan_badge_20_03 | sc/ui.sc | clan_badge_20_03 | 
+| 77 | clan_badge_21_01 | sc/ui.sc | clan_badge_21_01 | 
+| 78 | clan_badge_21_02 | sc/ui.sc | clan_badge_21_02 | 
+| 79 | clan_badge_21_03 | sc/ui.sc | clan_badge_21_03 | 
+| 80 | clan_badge_22_01 | sc/ui.sc | clan_badge_22_01 | 
+| 81 | clan_badge_22_02 | sc/ui.sc | clan_badge_22_02 | 
+| 82 | clan_badge_22_03 | sc/ui.sc | clan_badge_22_03 | 
+| 83 | clan_badge_22_04 | sc/ui.sc | clan_badge_22_04 | 
+| 84 | clan_badge_22_05 | sc/ui.sc | clan_badge_22_05 | 
+| 85 | clan_badge_22_06 | sc/ui.sc | clan_badge_22_06 | 
+| 86 | clan_badge_23_01 | sc/ui.sc | clan_badge_23_01 | 
+| 87 | clan_badge_23_02 | sc/ui.sc | clan_badge_23_02 | 
+| 88 | clan_badge_23_03 | sc/ui.sc | clan_badge_23_03 | 
+| 89 | clan_badge_24_01 | sc/ui.sc | clan_badge_24_01 | 
+| 90 | clan_badge_24_02 | sc/ui.sc | clan_badge_24_02 | 
+| 91 | clan_badge_24_03 | sc/ui.sc | clan_badge_24_03 | 
+| 92 | clan_badge_25_01 | sc/ui.sc | clan_badge_25_01 | 
+| 93 | clan_badge_25_02 | sc/ui.sc | clan_badge_25_02 | 
+| 94 | clan_badge_25_03 | sc/ui.sc | clan_badge_25_03 | 
+| 95 | clan_badge_25_04 | sc/ui.sc | clan_badge_25_04 | 
+| 96 | clan_badge_25_05 | sc/ui.sc | clan_badge_25_05 | 
+| 97 | clan_badge_25_06 | sc/ui.sc | clan_badge_25_06 | 

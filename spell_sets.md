@@ -1,4 +1,4 @@
 # ~/assets/csv_logic/spell_sets.csv
-| "Name" | "Spells" | 
-| --- | --- | 
-| "String" | "String" | 
+| No. | "Name" | "Spells" | 
+| --- | --- | --- | 
+| 1 | "String" | "String" | 

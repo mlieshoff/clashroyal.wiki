@@ -1,4 +1,4 @@
 # ~/assets/csv_client/background_decos.csv
-| "Name" | "FileName" | "ExportName" | "Layer" | 
-| --- | --- | --- | --- | 
-| "string" | "string" | "string" | "String" | 
+| No. | "Name" | "FileName" | "ExportName" | "Layer" | 
+| --- | --- | --- | --- | --- | 
+| 1 | "string" | "string" | "string" | "String" | 

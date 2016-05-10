@@ -1,7 +1,7 @@
 # ~/assets/csv_logic/damage_types.csv
-| "Name" | "Efficiency" | "NumberOfJumps" | "MinBuffChance" | "MaxBuffChance" | "Buff" | "DamageEffect" | "BuffTime" | 
-| --- | --- | --- | --- | --- | --- | --- | --- | 
-| "String" | "int" | "int" | "int" | "int" | "String" | "String" | "int" | 
-| "Physical" | 100 |   |   |   |   | "Damage" |   | 
-| "Fire" | 100 |   |   |   |   | "Damage" |   | 
-| "Poison" | 100 |   |   |   | "Poison" | "Damage" |   | 
+| No. | "Name" | "Efficiency" | "NumberOfJumps" | "MinBuffChance" | "MaxBuffChance" | "Buff" | "DamageEffect" | "BuffTime" | 
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | 
+| 1 | "String" | "int" | "int" | "int" | "int" | "String" | "String" | "int" | 
+| 2 | "Physical" | 100 |   |   |   |   | "Damage" |   | 
+| 3 | "Fire" | 100 |   |   |   |   | "Damage" |   | 
+| 4 | "Poison" | 100 |   |   |   | "Poison" | "Damage" |   | 
